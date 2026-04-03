@@ -15,6 +15,7 @@ const CURRENCY_SYMBOLS: Record<CURRENCY, string> = {
   HUF: "Ft",
   ILS: "₪",
   JPY: "¥",
+  MYR: "RM",
   NZD: "$",
   NOK: "kr",
   PLN: "zł",
@@ -33,6 +34,7 @@ const ENERGY_PRICE_IN_SUBUNIT: Partial<Record<CURRENCY, string>> = {
   EUR: "ct", // Euro cent
   GBP: "p", // GB pence
   ILS: "ag", // Israeli agora
+  MYR: "sen", // Malaysia cent
   NZD: "c", // New Zealand cent
   NOK: "øre", // Norwegian øre
   PLN: "gr", // Polish grosz
